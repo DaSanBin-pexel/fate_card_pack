@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+*.local
+
+# 严禁将原始像素素材大包及商业素材衍生图提交至源码仓库（本地硬盘原文件保留不动）
+/assets/*
+!/assets/drafts/
+/public/assets/pixel/

@@ -1,0 +1,13 @@
+﻿kind,id,label,cost,healthBonus,moodBonus,intellectBonus,charmBonus,affinityBonus,giftCashBack,allNpcAffinity,description
+wedding_style,travel_elope,领证旅行结婚,3000,,14,,2,12,,,极简自由的二人蜜月之旅，性价比拉满。
+wedding_style,western_lawn,温馨西式草坪婚礼,12000,,20,,6,16,,,鲜花拱门与白纱礼服，浪漫清新不俗套。
+wedding_style,chinese_traditional,传统中式凤冠霞帔,20000,,22,,8,18,7500,,"十里红妆热闹喜庆，宾客随礼可回血 ¥7,500！"
+wedding_style,luxury_gala,奢华星光盛典,58000,,32,,14,25,,10,全城瞩目的梦幻婚礼，全体在世亲友额外好感 +10！
+wedding_venue,garden_bnb,城市秘境花园民宿,2000,3,4,,,,,,亲友围坐长桌畅聊，温馨治愈（健康 +3、心情 +4）。
+wedding_venue,five_star_hotel,五星级酒店水晶宴会厅,10000,,6,,5,,,,排面十足的经典殿堂（魅力 +5、心情 +6）。
+wedding_venue,water_town,江南古镇水乡画舫,14000,,9,4,,,,,小桥流水摇橹迎亲，风雅诗意（智力 +4、心情 +9）。
+wedding_venue,island_cliff,海岛日落悬崖教堂,24000,,12,,8,,,,面朝晚霞大海许下誓言（魅力 +8、心情 +12）。
+college_major,cs_ai,计算机与人工智能,,,,2,,,,,在读期间每年智力额外 +2，理工科技路线首选
+college_major,finance,金融与商科管理,,,,1,1,,,,在读期间每年智力 +1、魅力 +1，投行与创业两相宜
+college_major,media_art,传媒与艺术设计,,,1,,2,,,,在读期间每年魅力 +2、心情 +1，高魅力路线王牌
+college_major,medicine,临床医学与生命科学,,2,,1,,,,,在读期间每年智力 +1、健康 +2，懂养生更抗病

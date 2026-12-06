@@ -1,0 +1,101 @@
+﻿id,name,rarity,stages,minAge,maxAge,themes,flavor
+D01,踩香蕉皮原地起飞,N,all,1,100,gambler,走在平地上精准踩中一颗完美成熟香蕉皮，后空翻三周半直接登出人生。
+D02,天降像素鸽子精准命中,N,all,1,100,gambler,一只吃撑的肥鸽子从 28 楼自由落体，与你的天灵盖完成了历史性会师。
+D03,洗澡触电唱响高音,N,youth|adult|middle|elder,14,100,gambler,边泡澡边给山寨充电宝充电，临走前飙出了人生唯一一次海豚音。
+D04,吃泡面忘记撕调料包,N,youth|adult,14,44,gambler,饿极了一口吞下整块压缩蔬菜，被命运的喉糖精准锁喉。
+D05,熬夜修仙当场飞升,R,youth|adult|middle,14,64,gambler,“打完这把就睡”成了你留在人间的最后一句经典名言。
+D06,野生河豚盲盒翻车,R,middle|elder,58,100,gambler,大厨拍胸脯说“绝对没毒”，三分钟后你看见太奶在冲你招手。
+D07,失控扫地机器人追尾,R,youth|adult|middle|elder,18,72,gambler,家里那台智障扫地机突然开启狂暴模式，把你顶下了玄关台阶。
+D08,健身房十倍卧推挑战,SR,youth,16,20,gambler,为了在暗恋对象面前装帅多加了两片杠铃，直接练成了二维扁平画。
+D09,误饮过期十年神仙水,SR,middle|elder,45,100,gambler,翻出柜底一瓶“长生不老秘酿”，喝完确实永远定格在了这一岁。
+D10,蹦极绳是九块九拼单,SSR,youth|adult|middle,22,55,gambler,纵身一跃拥抱自由，直到落到半空才听见老板喊：“绳子忘了打结！”
+D11,被氦气球带往平流层,N,child|youth,4,22,gambler|miracle,游乐园一口气抓了五十个氦气球拍照，直接原地起飞加入了云朵编队。
+D12,泡泡糖吹大反被吞噬,N,child|youth,4,16,gambler,挑战全校最大泡泡糖纪录，结果泡泡回弹把你包成了粉色琥珀。
+D13,误闯村口大鹅禁区,N,child|youth|adult,1,44,gambler|encounter,低估了村口鹅霸的领地意识，被追得左脚绊右脚直接原地退场。
+D14,滑梯静电触发雷劫,N,child,3,10,gambler|miracle,穿羽绒服从塑料滑梯俯冲而下，积攒的十万伏静电让你原地羽化。
+D15,捉迷藏藏进次元夹缝,N,child,4,12,gambler|miracle,为了赢下捉迷藏钻进神秘老衣柜，结果一脚踩进异世界再没回来。
+D16,跳跳糖配可乐原地升空,N,child|youth,4,16,gambler|wellness,坚信科学流言是假的，吞完三包跳跳糖灌下半瓶冰可乐当场发射。
+D17,抓娃娃机强行钻口卡住,N,child|youth,4,22,gambler|wealth,为了够到最后一只限量玩偶半身钻进出货口，被机器判定为特等奖。
+D18,笑到岔气灵魂出窍,N,all,1,100,gambler|encounter,听见一个地狱级冷笑话笑拍大腿，一口气没接上直接笑着退服。
+D19,喝珍珠奶茶被珍珠狙击,N,youth|adult|middle|elder,14,100,gambler|wellness,用力猛吸杯底最后一颗弹力珍珠，它以音速精准击中了你的灵魂开关。
+D20,边走路边刷手机掉下井,N,youth|adult|middle,14,64,gambler,刚打出一行“哈哈笑死我了”，脚下一空直接去和下水道忍者做邻居。
+D21,抢红包手速过快抽筋,N,all,1,100,gambler|wealth,为了抢群里那两毛钱拼手气红包猛戳屏幕，结果抢到后激动晕厥。
+D22,外卖微辣变态辣翻车,N,youth|adult|middle,22,60,gambler|wellness,老板理解的“微辣”是九级工业辣，一口下去你直接看见了太上老君。
+D23,吃火锅被肥牛卷封印,N,youth|adult|middle|elder,14,100,gambler,怕被抢食一口吞下刚出锅的滚烫毛肚加肥牛，热气直接把你送走。
+D24,冬天舔铁栏杆原地冻住,N,child|youth,1,22,gambler,不信邪非要亲测东北铁栏杆是不是甜的，最终化身小区永久雕塑。
+D25,快递纸箱山塌方掩埋,N,youth|adult|middle,14,64,gambler|wealth,双十一囤的三百个快递在客厅堆成珠峰，抽最底盒时触发完美雪崩。
+D26,打喷嚏震碎人生血条,N,all,1,100,gambler|wellness,憋喷嚏没憋住反而蓄力放大，一记核爆喷嚏把自己震出了服务器。
+D27,玩密室逃脱被 NPC 吓退服,N,youth|adult,16,44,gambler|encounter,嘴硬说自己是坚定的唯物主义者，结果电灯一黑当场魂飞天外。
+D28,连喝五杯冰美式心跳停摆,N,youth|adult|middle,16,64,gambler|growth,为了赶明早的方案拿浓缩咖啡当白开水灌，心脏宣布罢工退群。
+D29,晾衣杆精准空降敲天灵,N,all,1,100,gambler,路过老小区楼下抬头看风景，一根饱经风霜的不锈钢杆完成精准制导。
+D30,自制黑暗料理试吃阵亡,N,youth|adult|middle,13,64,gambler|wellness,自信往泡面里加了榴莲、老干妈和板蓝根，尝完第一口原地登仙。
+D31,共享单车链条瞬间崩飞,N,youth|adult|middle,22,60,gambler,赶打卡站起来猛蹬踏板，链条啪一声断掉，你表演了教科书级前空翻。
+D32,拔智齿后偷啃酱大骨,N,youth|adult,13,44,gambler|wellness,把牙医“清淡流食”的叮嘱当耳旁风，啃大骨时直接把自己送进剧情杀。
+D33,熬夜追更烂尾番气绝,N,youth|adult,14,44,gambler,苦等十年的神作大结局居然是主角梦醒了，血压飙升当场退游。
+D34,钓鱼空军气急跌进鱼塘,N,adult|middle|elder,23,100,gambler|encounter,蹲守一天只钓上一只破草鞋，挥杆泄愤时反被浮漂带进了深水区。
+D35,看盘全绿血压突破天际,N,adult|middle|elder,23,100,gambler|wealth,满仓抄底结果跌停板焊死，心电图顺着 K 线走势拉成了一条直线。
+D36,自己修插座忘了拉电闸,N,adult|middle|elder,23,100,gambler,自信满满说“省两百块电工费”，螺丝刀一捅原地解锁爆炸头皮肤。
+D37,广场舞抢 C 位旋转升天,N,middle|elder,45,100,gambler|encounter,为了稳坐音响旁黄金 C 位连转十八圈，直接像陀螺一样旋出了地球。
+D38,菜市场抢特价鸡蛋摔飞,N,middle|elder,45,100,gambler|wealth,百米冲刺速度堪比短跑冠军，可惜在蛋壳阵上打滑完成了华丽谢幕。
+D39,公园单杠大回环脱手,N,middle|elder,45,100,gambler|wellness,大爷非要给年轻人展示绝世轻功，第三圈脱手飞进了旁边荷花池。
+D40,错把洁厕灵当蓝莓汁喝,N,elder,65,100,gambler|wellness,没戴老花镜在冰箱顺手拿错瓶子，喝完嘴里吐着泡泡飘向了天堂。
+D41,撞树养生撞塌老槐树,N,middle|elder,45,100,gambler|wellness,每天清晨铁背撞树练神功，终于在今天把百年老树撞倒顺便把自己压平。
+D42,吃核桃徒手硬劈崩飞牙,N,adult|middle|elder,23,100,gambler,非要用大牙证明宝刀未老，结果核桃毫发无损你直接笑中带泪退场。
+D43,被胖橘猫踩胸口窒息,N,all,1,100,gambler|encounter,二十八斤重的爱猫半夜从衣柜顶精准空降你胸口，沉重的爱送你走。
+D44,雨天撑铁伞变身引雷针,N,youth|adult|middle|elder,14,100,gambler|miracle,雷暴天站在空地发朋友圈配文“渡劫”，老天爷贴心地立刻安排了。
+D45,吹气球用力过猛吹飞魂,N,child|youth|adult,1,44,gambler,派对上自告奋勇承包两百个气球，吹到最后一个时灵魂也跟着进去了。
+D46,看鬼片憋尿憋出内伤,N,youth|adult,13,44,gambler|wellness,大半夜死活不敢下床去厕所，硬生生把自己憋进了传奇离谱榜单。
+D47,作业堆太高坍塌砸晕,R,child|youth,6,18,gambler|growth,开学前夜狂补一整暑假的练习册，书山突然倾倒实现了真正的知识致死。
+D48,踩滑板冲坡直通云霄,R,child|youth,8,22,gambler,自信挑战小区最陡车库下坡，刹车失灵直接化身人形火箭冲出画面。
+D49,偷玩爸爸无人机被吊走,R,child,4,12,gambler|miracle,把工业级农用无人机当玩具遥控，衣领被挂钩勾住直接飞越了县城。
+D50,通宵排位十连跪道心崩,R,youth|adult,13,44,gambler,凌晨四点看着满屏红色战绩，胸口一闷把灵魂交给了泉水复活倒计时。
+D51,表白社死原地抠出地缝,R,youth|adult,13,44,gambler|encounter,在全校广播深情告白却喊错了名字，脚趾当场抠穿地壳直通地心。
+D52,团建信任背摔没人接住,R,adult|middle,23,60,gambler|encounter,闭眼高喊“我相信你们”向后倒去，结果同事们刚好全在低头抢群红包。
+D53,误食云南野生见手青,R,youth|adult|middle,13,64,gambler|miracle,没炒熟就急着尝鲜，看见满屋子小精灵跳舞后你高高兴兴跟着走了。
+D54,网红玻璃栈道吓碎胆,R,all,1,100,gambler|encounter,刚走上透明栈道就听见特效玻璃裂开音效，吓得直接灵魂先行下山。
+D55,盲盒连抽十个雷款气晕,R,youth|adult|middle,14,64,gambler|wealth,花光半年积蓄端箱求隐藏，结果拆出十个一模一样的丑娃当场黑屏。
+D56,剧本杀凶手太入戏穿帮,R,youth|adult,16,44,gambler|encounter,为了证明清白表演吞道具毒药，结果误拿了桌上过期半年的道具墨水。
+D57,自制家用高压锅炼丹,R,adult|middle,23,64,gambler|wellness,跟着短视频学高压锅炖整鸡，排气阀没放稳直接把厨房改造成了发射井。
+D58,健身私教地狱波比跳,R,youth|adult|middle,13,64,gambler|wellness,咬牙说“再来最后一组”，结果这最后一组真的成了人生谢幕演出。
+D59,打麻将清一色自摸笑厥,R,adult|middle|elder,23,100,gambler|wealth,手牌天胡大四喜加杠上开花，刚喊完“给钱”就笑着完成了人生大满贯。
+D60,盘核桃盘出静电火花,R,middle|elder,45,100,gambler|wealth,价值连城的老核桃突然滚进下水道，俯身猛捞时直接一头栽进了异次元。
+D61,喝下邻居自酿毒蛇药酒,R,middle|elder,45,100,gambler|wellness,泡了五年的药酒开盖瞬间，瓶里那条冬眠蛇睁眼冲你眨了一下。
+D62,买保健品免费鸡蛋踩踏,R,elder,65,100,gambler|wealth,凌晨五点排第一领免费鸡蛋，被后面大爷大妈的热情浪潮推上了云端。
+D63,象棋悔棋激怒公园棋神,R,middle|elder,45,100,gambler|encounter,连悔三步车马炮还不认输，激动拍案时把自己的血压拍到了月球。
+D64,盲信偏方连吞十斤大蒜,R,middle|elder,45,100,gambler|wellness,听信养生群“吃蒜长生”秘籍，把方圆五百米蚊子和自己一块送走了。
+D65,网购九块九蹦床弹飞,R,youth|adult,14,44,gambler|wealth,在家客厅测试拼单特价蹦床，一脚踩偏把自己像炮弹一样弹进了吊灯。
+D66,KTV 飙高音震破肺泡,R,youth,13,20,gambler|encounter,为了在暗恋对象面前唱原调《青藏高原》，唱到最高音时原地羽化。
+D67,露营野炊点着防风帐篷,R,youth|adult|middle,13,64,gambler,在封闭帐篷里自信支起炭火烤肉，浪漫氛围直接升级成仙境烟雾。
+D68,坐过山车假发飞出惹祸,R,adult|middle|elder,23,100,gambler,最高点俯冲时伸手去捞飘走的昂贵假发，顺手解开了命运的保险杠。
+D69,电动按摩椅开启狂暴档,R,adult|middle|elder,23,100,gambler|wellness,商场扫码按摩椅突然系统错乱，把你当成拉面面团揉了整整十分钟。
+D70,熬夜抢演唱会门票心脏骤停,R,youth|adult,14,44,gambler|encounter,抢到内场第一排刚跳起来欢呼，转头发现买成了明年南极巡演气绝。
+D71,阳台种菜引来马蜂军团,R,middle|elder,45,100,gambler|wellness,拿苍蝇拍试图驱赶阳台筑巢的虎头蜂，结果触发了全员空袭模式。
+D72,退休旅游团拍照退步落崖,R,elder,65,100,gambler|encounter,挥舞丝巾喊着“再退半步拍全山”，结果真的与壮丽山河融为一体。
+D73,给手机边充边打团变手雷,R,youth|adult,14,44,gambler,华强北祖传山寨充电线终于在五杀瞬间引爆，带你和敌方水晶同归于尽。
+D74,被自家扫地机和猫合谋,SR,all,1,100,gambler|encounter,主子骑在狂暴扫地机上对你展开精准围剿，滑倒后优雅地退出了人生。
+D75,魔术箱大变活人没变回,SR,child|youth,1,22,gambler|miracle,校庆上主动当魔术师助手钻进暗门箱，拉开帘子后全场只剩一只白鸽。
+D76,论文忘保存电脑蓝屏升天,SR,youth|adult,18,25,gambler|growth,三万字毕业论文熬了七天没按 Ctrl+S，停电那刻你的魂也跟着断电了。
+D77,误入传销式磁疗太空舱,SR,middle|elder,45,100,gambler|wealth,花十万块体验“量子永生睡眠舱”，结果舱门卡死直接发射去了外太空。
+D78,极限挑战生吞整瓶芥末,SR,youth|adult,13,44,gambler|encounter,为了赢下朋友打赌的两百块红包一口闷完绿芥末，直冲天灵盖羽化。
+D79,炒币百倍杠杆三秒爆仓,SR,adult|middle,23,64,gambler|wealth,刚幻想好明天提哪辆超跑，一根天地针直接把余额和心跳同时归零。
+D80,直播间连麦抽中诅咒古董,SR,youth|adult|middle|elder,18,100,gambler|miracle,九十九块拍下主播含泪割爱的“秦始皇充电宝”，刚插电就把你传回了战国。
+D81,年终奖发了一张感恩奖状,SR,adult|middle,23,60,gambler|wealth,全年无休加班三千小时，老板含泪颁给你“精神股东奖”，一口老血气绝。
+D82,误喝实验台神秘荧光饮料,SR,youth|adult,13,44,gambler|growth,把师兄配制的未知试剂当成冰镇脉动一饮而尽，直接原地发光羽化。
+D83,大爷吊脖健身变身风铃,SR,middle|elder,45,100,gambler|wellness,迷信公园网红吊脖治颈椎，晃着晃着把自己晃进了牛顿力学反面教材。
+D84,潜水拍照忘了看氧气表,SR,youth|adult|middle,16,55,gambler|encounter,为了和水下海龟拍出朋友圈百赞大片憋足劲摆造型，顺便留在了海底龙宫。
+D85,被失控智能冰箱锁进冷库,SR,all,1,100,gambler|miracle,半夜偷吃冰淇淋被 AI 智能家居判定为热量超标，直接执行冰封保鲜。
+D86,相亲遇前任全家尴尬升天,SR,adult|middle,23,64,gambler|encounter,推开包厢门发现相亲对象居然是前任的表妹，社死能量瞬间突破临界值。
+D87,在鬼屋把工作人员吓晕反被压,SR,youth|adult,13,44,gambler|encounter,对着扮鬼小哥反向嘶吼结果把两百斤壮汉吓晕，精准倒在你身上完成双杀。
+D88,老宅挖出哑弹当铁疙瘩敲,SR,middle|elder,45,100,gambler|wealth,以为挖到了传世青铜宝鼎，拿大锤敲锈那一刻全村见证了你的璀璨谢幕。
+D89,吃自助餐扶墙进抬墙出,SR,all,1,100,gambler|wealth,誓要把 198 元餐费吃出 1980 元价值，炫完第八盘海鲜后光荣撑退服。
+D90,太空旅游买到拼多多船票,SR,adult|middle|elder,23,100,gambler|miracle,低价抢到近地轨道观光座，飞船起飞后发现安全带是胶带黏的。
+D91,寿宴吹蜡烛一口气吹回零岁,SR,elder,65,100,gambler|miracle,九十岁大寿蛋糕插满九十根蜡烛，猛吸一口气吹灭后笑眯眯领了重开券。
+D92,天降百斤陨石精准点名,SSR,youth|adult|middle|elder,14,100,gambler|miracle,一颗穿越三亿光年的铁陨石绕过全地球八十亿人，精准签收了你的快递地址。
+D93,中了五亿彩票当场喜极飞升,SSR,adult|middle|elder,23,100,gambler|wealth,核对完最后一个蓝球号码确认独揽五亿大奖，狂笑三声直接笑着见了财神。
+D94,外星飞碟抓错样本顺手带走,SSR,all,1,100,gambler|miracle,半夜下楼倒垃圾被一道绿光罩住，外星人抓走你后才发现抓的不是大熊猫。
+D95,卡包连出十张 UR 触发天劫,SSR,all,1,100,gambler|miracle,欧气浓度瞬间突破宇宙安全阈值，命运管理局派雷公把你请去喝茶了。
+D96,被自己穿越回来的孙子剧透死,SSR,middle|elder,60,100,gambler|miracle,未来孙子坐时光机回来想告诉你下期彩票号，刚开口就触发了时间悖论抹除。
+D97,误触地球在线服务器重启键,SSR,all,1,100,gambler|miracle,在公园假山缝里摸到一个闪红光的按钮手贱按下去，只有你一个账号被清档。
+D98,死神加班太困勾错名字,UR,youth|adult|middle,22,60,gambler|miracle,地府考核最后一天死神眼花勾串行，带你走后尴尬笑道：“哥们重开一把？”
+D99,宇宙级卡顿把你卡出地图外,UR,all,1,100,gambler|miracle,早上穿鞋时踩中了现实世界的贴图缝隙，整个人直接穿模掉进了无尽虚空！
+D100,策划手滑删了你的角色存档,UR,all,1,100,gambler|miracle,命运主脑维护时手抖敲错一行指令，全宇宙唯独把你一键回收进了重开卡池！

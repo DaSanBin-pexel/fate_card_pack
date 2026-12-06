@@ -1,0 +1,7 @@
+﻿id,name,minIntellect,minCharm,baseSalary,maxLevel,isSeniorTier,description
+job_clerk,便利店店员 / 外卖骑手,,,24000,4,,零门槛保底生存岗位，风里来雨里去攒卡包基金。
+job_office,公司文员 / 行政专员,40,,42000,4,,朝九晚六普通白领，稳步积累资产。
+job_pr,品牌公关 / 网红主播,,60,72000,4,true,靠颜值与口才变现的高魅力路线高薪岗。
+job_engineer,互联网资深工程师,65,,96000,4,true,用头发换年薪的智力路线主力岗。
+job_director,金融投行总监 / 架构师,82,,165000,4,true,中后期财富核心引擎，稳步冲刺史诗与传奇包。
+job_ceo,集团首席执行官 (CEO),88,78,260000,4,true,顶级职业天花板，纵横商界畅拆高阶命运包。

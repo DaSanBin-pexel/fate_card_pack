@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN" data-render-style="pixel">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>命运卡包 · Fate Card Pack</title>
+    <style>
+      /* 放在 index.html 中使用相对路径 ./assets/pixel/...，确保根路径与 GitHub Pages 子路径部署均 100% 生效 */
+      @font-face {
+        font-family: "FusionPixel";
+        src: url("./assets/pixel/fonts/fusion-pixel-12px-zh_hans.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      :root {
+        --px-cursor-default: url("./assets/pixel/ui/cursor_default.png") 4 4, auto;
+        --px-cursor-pointer: url("./assets/pixel/ui/cursor_pointer.png") 10 4, pointer;
+        --px-cursor-denied: url("./assets/pixel/ui/cursor_denied.png") 4 4, not-allowed;
+      }
+    </style>
+  </head>
+  <body class="pixel-body selection:bg-[#4488e0]/30">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

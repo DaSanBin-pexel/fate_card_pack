@@ -1,0 +1,39 @@
+﻿id,module,tab,name,stages,minAge,maxAge,energyCost,moneyCost,health,mood,intellect,charm,minIntellect,minCharm,oncePerYearFlag,requiresSeniorCareer,curesSickness,preventsSicknessThisYear,allergyRiskChance,adventureChance,adventureTier,description
+sw_infant_lullaby,study_work,婴幼儿早教,看黑白卡与听睡前儿歌,child,0,2,15,0,,2,1,,,,,,,,,,,适合 0~2 岁宝宝的免费视觉听觉启蒙，温和开发大脑。
+sw_infant_early_edu,study_work,婴幼儿早教,去早教中心上感统启蒙课,child,0,2,25,350,,1,2,1,,,,,,,,,,专业老师引导积木与节拍互动，打下早教底子。
+sw_kinder_craft,study_work,学习,幼儿园手工与识字启蒙,child,3,5,20,0,,1,2,,,,,,,,,,,折纸捏泥巴顺便认字数数，轻松为 6 岁小学入学摸底做准备。
+sw_child_class,study_work,学习,认真上小学课与写作业,child,6,12,20,0,,-2,2,,,,,,,,,,,零成本稳定提智力，备战小升初选拔考。
+sw_child_hobby,study_work,学习,报兴趣特长班,child,3,12,25,500,,,2,2,,,,,,,,,,钢琴绘画双管齐下，智力魅力同步成长。
+sw_child_olympiad,study_work,学习,奥数 / 作文冲刺补习,child,6,12,35,1000,,-5,4,,,,,,,,,,,高强度刷题，冲刺 12 岁重点初中名额！
+sw_youth_library,study_work,学习,图书馆自习刷题,youth,,,25,0,,-3,3,,,,,,,,,,,免费卷王路线，备战中考、高考与高薪门槛。
+sw_youth_cert,study_work,学习,考取专业技能证书,youth,16,,40,1500,,,4,2,,,,,,,,,,16 岁起可报考技能证书，大幅拔高智力与履历竞争力。
+sw_youth_flyer,study_work,兼职,街头派发传单,youth,16,,25,-350,-2,-3,,,,,,,,,,,,16 岁起可打工赚钱，辛苦凑齐心仪稀有卡包！
+sw_youth_cafe,study_work,兼职,咖啡店 / 书店打工,youth,16,,30,-750,,-2,,1,,35,,,,,,,,需 16 岁+ 且魅力 >= 35，文艺又赚钱。
+sw_youth_tutor,study_work,兼职,金牌家教兼职,youth,18,,35,-1300,,-3,1,,55,,,,,,,,,大学生热门高薪兼职（18 岁+ 且智力 >= 55）。
+sw_adult_upskill,study_work,职场进修,在职进修提升,adult|middle,,,30,4500,,,4,2,,,,,,,,,,花钱买课精进本领，冲击更高年薪岗位门槛。
+sw_elder_college,study_work,退休生活,老年大学听课,elder,,,20,500,,3,2,,,,,,,,,,,活到老学到老，防衰老还能结交新朋友。
+sw_elder_memoir,study_work,退休生活,撰写个人回忆录,elder,,,25,-1750,,2,2,,,,memoirWrittenThisYear,,,,,,,"每年限 1 次，智力 >= 70 时版税翻倍至 ¥3,500！"
+sw_elder_advisor,study_work,退休生活,返聘行业顾问,elder,,,30,-7500,-4,,,,,,advisorWorkedThisYear,true,,,,,,"需退休前曾任中高级岗位，每年限 1 次赚取 ¥7,500 顾问费。"
+act_infant_swim,activity,婴幼儿游泳,婴幼儿水育恒温游泳,child,0,2,20,240,3,3,,,,,,,,,,,,戴着小脖圈扑腾戏水，增强宝宝心肺与免疫力。
+act_infant_crawl,activity,早教爬行,爬行垫感统与学步练习,child,0,2,15,0,2,,1,,,,,,,,,,,在客厅软垫上努力翻身学爬，免费又安全。
+act_infant_stroller,activity,户外推车,婴儿车小区晒太阳,child,0,2,15,0,2,3,,,,,,,,,,,,晒晒暖阳补补钙，顺便冲路过的阿姨露出甜笑。
+act_infant_picture,activity,早教爬行,亲子布书翻翻乐,child,0,2,15,80,,2,2,,,,,,,,,,,撕不烂的有声布书，边啃边看启蒙认知。
+act_child_park_ride,activity,游乐场,坐旋转木马 / 碰碰车,child,3,12,20,200,1,6,,,,,,,,,,,,童年快乐天花板，瞬间回满好心情。
+act_child_picture_book,activity,绘本馆,沉浸式看绘本故事,child,3,12,20,100,,3,3,,,,,,,,,,,边看画册边长脑子，轻松又愉快。
+act_child_grass,activity,公园,草坪追蝴蝶晒太阳,child,3,12,15,0,3,3,,,,,,,,,,,,免费户外放电，健康心情双回升。
+act_fit_jog,activity,健身,户外慢跑 / 撸铁塑形,youth|adult|middle,,,25,300,4,2,,2,,,,,,,,,,花小钱换结实身板与阳光线条。
+act_fit_pt,activity,健身,私教健美特训,youth|adult|middle,16,,35,1800,6,,,5,,,,,,,,,,强效练出好体态，健康与魅力狂涨。
+act_read_deep,activity,读书,深度精读专业书,youth|adult|middle,,,25,200,,1,4,,,,,,,,,,,静心充电，稳步提升股市眼光与职场竞争力。
+act_walk_night,activity,散步,晚风压马路放空,youth|adult|middle,,,15,0,2,5,,,,,,,,,,,,零成本情绪减压，缓解内耗。
+act_elder_taichi,activity,公园太极,晨起打一套太极拳,elder,,,20,0,5,3,,,,,,,,,,,,免费养生王牌，稳住高龄健康线。
+act_elder_chess,activity,棋牌室,约老友杀三盘象棋,elder,,,20,100,,5,3,,,,,,,,,,,棋盘搏杀笑声不断，脑子越用越灵光。
+act_elder_dance,activity,广场舞,夜晚广场热情领舞,elder,,,25,0,4,4,,3,,,,,,,,,,夕阳红人气王，健康魅力心情三丰收！
+trv_infant_zoo,travel,周边游,亲子推车逛植物园,child,0,2,20,180,2,4,,,,,,,,,,,,0~2 岁宝宝专属近郊呼吸新鲜空气，看看小花小鱼。
+trv_local,travel,周边游,周末农家乐 / 露营,all,3,,25,1200,2,7,,,,,,,,,,0.2,local,20% 概率触发旅途小奇遇（拥有载具可享打折）。
+trv_domestic,travel,国内游,热门古城深度游,all,4,,35,6000,,12,2,3,,,,,,,,0.35,domestic,4 岁+ 可参与，35% 概率触发惊喜奇遇或偶遇新朋友！
+trv_abroad,travel,出国游,环游世界头等舱,all,8,,45,28000,3,20,,7,,,,,,,,0.55,abroad,8 岁+ 可参与，55% 概率触发高额奇遇或结识高稀有度 NPC！
+med_clinic,medical,门诊看病,社区诊所开药,all,,,15,800,6,,,,,,,,true,,,,,治愈「生病」状态并回血 +6，前期高性价比救命药。
+med_hospital,medical,门诊看病,三甲专家特需治疗,all,,,20,5000,15,3,,,,,,,true,,,,,治愈「生病」状态并强效回血 +15，重病和高龄急救必备。
+med_infant_checkup,medical,健康体检,婴幼儿儿保与疫苗接种,child,0,2,15,300,5,,,,,,checkupDoneThisYear,,,true,,,,0~2 岁宝宝年度儿保检查（每年限 1 次）：健康 +5，本年度生病概率清零。
+med_checkup,medical,健康体检,年度全面深度体检,all,3,,15,2000,5,,,,,,checkupDoneThisYear,,,true,,,,每年限 1 次：健康 +5，且本年度生病触发率清零。
+med_beauty,medical,医美理疗,皮肤管理 / 精致微调,youth|adult|middle|elder,18,,20,12000,,4,,6,,,,,,,0.1,,,成年后开放（18 岁+），立提魅力 +6（含 10% 轻微过敏风险）。
